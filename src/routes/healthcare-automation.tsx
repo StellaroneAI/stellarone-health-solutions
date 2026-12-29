@@ -83,7 +83,7 @@ function HealthcareAutomationPage() {
       </Section>
 
       <Section>
-        <div className="max-w-3xl"><Disclaimer>Automation and AI examples on this page are conceptual and subject to workflow, integration, security and operational review. They do not represent guaranteed outcomes or confirmed production deployments.</Disclaimer></div>
+        <div className="max-w-3xl"><Disclaimer>Automation and AI workflows on this page are designed and built with each client and are subject to workflow, integration, security and operational review. Scope is defined per engagement, and no outcomes are guaranteed.</Disclaimer></div>
       </Section>
       <CtaBand title="Explore a practical automation opportunity" description="Bring us one repetitive healthcare workflow. We’ll discuss the current process, exceptions and where controlled automation may fit." primaryLabel="Discuss an Automation Opportunity" secondaryLabel="Talk to StellarOne" />
     </>

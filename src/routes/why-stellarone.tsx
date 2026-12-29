@@ -126,9 +126,9 @@ function WhyPage() {
             <Disclaimer>
               We do not publish client names, logos, testimonials, case studies, awards,
               certifications, savings percentages or performance statistics on this website. Where
-              AI capabilities are described, they are presented as conceptual demonstrations of
-              designed workflows unless stated otherwise. Scope, references and specifics are
-              discussed directly during evaluation.
+              AI capabilities are described, they are presented as workflows StellarOne designs and
+              builds with clients, with human review and auditability. Scope, references and
+              specifics are discussed directly during evaluation.
             </Disclaimer>
           </div>
         </div>

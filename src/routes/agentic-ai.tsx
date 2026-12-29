@@ -61,28 +61,28 @@ function AgenticPage() {
 
       <Section>
         <SectionHeading
-          eyebrow="Conceptual demonstration"
+          eyebrow="Workflow design"
           title="How an agentic workflow is designed"
           description="Each stage is deliberate. Nothing reaches a payer or a patient record without a human decision."
         />
         <WorkflowDiagram
           className="mt-10"
           steps={FLOW}
-          caption="Conceptual demonstration of StellarOne's agentic workflow design."
+          caption="How StellarOne designs agentic workflows: human review before execution, with every step logged."
         />
       </Section>
 
       <Section tone="navy">
         <SectionHeading
           onNavy
-          eyebrow="Conceptual demonstration"
-          title="Agent concepts for healthcare operations"
+          eyebrow="Agent roles"
+          title="AI agents for healthcare operations"
           description="Illustrative agent roles mapped to familiar revenue cycle workflows."
         />
         <FeatureGrid className="mt-10" tone="navy" features={AGENT_CONCEPTS} />
         <p className="mt-6 text-xs text-on-navy-muted">
-          Conceptual demonstration. These agent roles describe designed workflows and are not a
-          claim of production deployments.
+          StellarOne designs and builds these human-in-the-loop, auditable agent workflows with
+          clients. Scope is defined per engagement.
         </p>
       </Section>
 
@@ -98,10 +98,9 @@ function AgenticPage() {
       <Section>
         <div className="max-w-3xl">
           <Disclaimer>
-            Conceptual demonstration: the agent roles and workflows described on this page represent
-            StellarOne's design approach to healthcare operational automation. They are not a
-            statement of currently deployed production AI agents, and no performance outcomes are
-            claimed.
+            The agent roles and workflows described on this page represent how StellarOne designs
+            and builds human-in-the-loop, auditable agentic AI with clients. Scope is defined per
+            engagement, and no performance outcomes are claimed.
           </Disclaimer>
         </div>
       </Section>

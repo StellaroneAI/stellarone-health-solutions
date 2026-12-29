@@ -94,9 +94,9 @@ function HealthcareAiPage() {
         <div className="max-w-3xl space-y-4">
           <Disclaimer>{MEDICAL_DISCLAIMER}</Disclaimer>
           <Disclaimer>
-            Conceptual demonstration: descriptions on this page reflect StellarOne's design and
-            evaluation approach to healthcare AI rather than claims about currently deployed
-            production systems or measured outcomes.
+            Descriptions on this page reflect how StellarOne designs and builds healthcare AI with
+            clients, with human review and auditable decisions. Scope is defined per engagement, and
+            no measured outcomes are claimed.
           </Disclaimer>
         </div>
       </Section>
